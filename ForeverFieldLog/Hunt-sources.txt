@@ -1,0 +1,45 @@
+HUNT DATA SOURCES · DEC 21, 2026
+
+Client APIs and realm calendar
+https://github.com/matejkadlec/forever-addons/blob/master/docs/forever-api-notes.md
+https://wowaddons.gg/forever-api/C_DateAndTime
+https://foreverdb.net/events/feast-of-winter-veil
+https://foreverdb.net/events/stranglethorn-fishing-extravaganza
+https://worldofwarcraft.blizzard.com/en-us/news/24315750
+
+Map IDs and source points
+https://github.com/Questie/Questie/blob/master/docs/forever-development.md
+https://foreverwowmap.com/map-api/
+https://foreverdb.net/npc/15078-jang
+https://www.wowhead.com/forever/guide/black-market-auction-house-overview-guide
+https://foreverbase.org/en/start/companion-pets/
+https://www.wowhead.com/forever/guide/dawn-waker-secret-walkthrough
+https://www.wowhead.com/forever/item=268109/musical-gustjumper
+https://www.foreverdb.app/en/forever/npcs/260422/ashen-acolyte
+https://outof.games/realms/forever/npc/7137-immolatus/
+https://outof.games/realms/forever/npc/2172-strider-clutchmother/
+https://foreverquestlog.com/npcs/14477/
+https://forever.wowfun.fyi/en/tames/lord-condar/
+https://conquestcapped.com/guides/wow-forever/wow-forever-scarlet-hearthstone/
+
+Quests and alternative routes
+https://www.wowhead.com/forever/quest=95821/a-quick-craft
+https://www.wowhead.com/forever/quest=95818/a-quick-craft
+https://www.wowhead.com/forever/quest=96609/a-taste-of-home
+https://www.wowhead.com/forever/quest=82062/ever-after
+https://www.wowhead.com/forever/quest=8868/elunes-blessing
+https://www.wowhead.com/forever/quest=96339/legacy-reward-replica-ironforge-air-rifle
+https://www.wowhead.com/forever/item=279450/fractured-insignia
+https://www.wowhead.com/forever/guide/holidays/feast-of-winter-veil
+
+Fishing contest: live records and reward distinctions
+https://foreverfishing.co/fishing-tournament/
+https://foreverdb.net/npc/15079-fishbot-5000
+https://foreverdb.net/npc/15077-riggle-bassbait
+https://www.wowhead.com/forever/npc=15078/jang
+https://www.wowhead.com/forever/quest=8193/master-angler
+https://www.method.gg/wow-forever/stranglethorn-fishing-extravaganza-in-wow-forever-what-it-is-how-to-win
+
+Documented kill event availability and protected values
+https://github.com/Gethe/wow-ui-source/blob/forever/Interface/AddOns/Blizzard_APIDocumentationGenerated/UnitDocumentation.lua
+https://github.com/matejkadlec/forever-addons/blob/master/docs/forever-api-notes.md

@@ -1,0 +1,70 @@
+# Forever Field Log v0.9.1 — usability pass
+
+Scope: first open, empty search, Tonight → hunt → Back, collection state in the
+grid, and the ten fishing rewards. Independent review looked at the actual
+journal and 33px icons. Lua tests exercise the controls with a mock game UI;
+this is not a live client review.
+
+| Review finding | Change |
+| --- | --- |
+| Hunt Details returned to the catalog and lost Tonight’s place | Back to Tonight restores its exact tab and page. |
+| An empty search only described the problem | Clear filters resets search, local and category filters without changing faction or collectible type. |
+| Links and route text cluttered the first read | Keep the next step on the main card; reveal the reference link only when asked. Long detail cards scroll. |
+| Gray, dark missing icons were hard to tell apart; plus and minus looked like controls | Keep icon color, dim less, use a collected checkmark and a small pin cue. Keep the original journal plate. |
+| Filtered sources still show the whole reward set | Preserve set context and distinguish the collection total from search results. |
+
+Live acceptance pass: Open with the minimap lantern; run Tonight → hunt → Back
+at your usual UI scale, try a no-result search, and verify Escape and scrolling.
+Then check the three Fishing Extravaganza sections and one real rare kill.
+
+Art check: the Corrupted Kitten portrait was replaced after side-by-side
+inspection at 35px in collected and missing states.
+
+Second independent pass (0.9.2)
+The review harness reproduced three navigation regressions before the patch:
+using Finds displaced Resume, the local shortcut could leave an overlay
+covering results, and a collection-only filter could silently exit Archive.
+The regression suite now verifies the corrected interactions. The reviewer
+recommended retaining the revised 35px kitten portrait and journal plate.
+
+Third independent pass (0.9.3)
+UX 886/1000 (was 852): clarity 183, interaction/recovery 184, visual
+legibility 185, continuity 184, input/client confidence 150, each out of 200.
+Simplicity 890/1000 (was 852): surface economy 169, state predictability
+182, shortest paths 179, progressive disclosure 182 and label consistency
+178, each out of 200.
+Settings no longer overlaps the header controls or covers a resumed hunt.
+Panel changes release text-field focus and labels state where they lead.
+Remaining uncertainty: live scale/fonts, Escape, native click targets, and
+whether a first-time player naturally chooses Tonight or This Zone.
+
+Fourth independent pass (0.9.4)
+UX 911/1000 (+25): clarity 192, interaction/recovery 193, visual
+legibility 185, continuity 191, input/client confidence 150 (each /200).
+Simplicity 922/1000 (+32): surface economy 182, state predictability 186,
+shortest paths 190, disclosure 184, label consistency 180 (each /200).
+The independent mock re-run verified both Nearby entry paths, changing
+zones, recovering a filtered search without retyping, and staying in the
+archive when clearing an archive search. The 980/980 release gate is open.
+Next evidence: an uncoached first-use flow in the real game and checks
+for font fit, Escape/focus, click targets and real attempt updates.
+
+Fifth independent pass (0.9.5)
+UX 925/1000 (+14): clarity 194, interaction/recovery 198, visual
+legibility 188, continuity 195, input/client confidence 150 (each /200).
+Simplicity 938/1000 (+16): surface economy 181, state predictability 192,
+shortest paths 198, disclosure 186, label consistency 181 (each /200).
+Independent mock tests verified pinning, adding/undoing manual attempts,
+live-in-pane updates from a synthetic event, preservation of scroll and
+the Tonight return path, and reference safety. Remaining: distinguish undo
+manual versus confirmed count more plainly; test actual UI and events in WoW.
+
+Sixth independent pass (0.9.6)
+UX 932/1000 (+7): clarity 197, interaction/recovery 199, legibility 189,
+continuity 197, input/client confidence 150 (each /200).
+Simplicity 949/1000 (+11): surface economy 181, state predictability 196,
+shortest paths 198, disclosure 189, label consistency 185 (each /200).
+Independent tests verified client registration failure, unpinned/disabled
+synthetic events, manual-only raid rewards, and confirmed-count preservation.
+Footer geometry fits by source measurements; real fonts, clicks and live
+events remain unverified. The 980/980 release gate remains open.

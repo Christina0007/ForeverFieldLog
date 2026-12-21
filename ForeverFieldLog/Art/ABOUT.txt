@@ -1,0 +1,11 @@
+Original visual assets made for Forever Field Log v0.7.
+Generated with OpenAI ImageGen: an illustrated journal plate and four sheets
+of painted inventory motifs. Converted and cropped for WoW's texture loader.
+Buttons, navigation states, and meters are drawn by the addon's own code.
+The addon uses the game's standard font objects and tooltip frame. It does not
+ship copied game textures or fetch any images over the network.
+
+Art brief: an illuminated, dark-leather pocket atlas with warm brass,
+violets, a lantern, a compass, and a sleeping dragon; keep the active panels
+quiet. The slot illustrations use jewel tones, dark plum backgrounds, and
+a readable silhouette at game scale.
